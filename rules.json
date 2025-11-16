@@ -1,0 +1,26 @@
+[
+  {
+    "description": "Rule 1",
+    "predicate": "any",
+    "conditions": [
+      {
+        "field": "From",
+        "predicate": "contains",
+        "value": "codingninjas"
+      },
+      {
+        "field": "From",
+        "predicate": "contains",
+        "value": "Youtube"
+      }
+    ],
+    "actions": [
+      {
+        "type": "Mark as Read"
+      }
+    ]
+  }
+]
+
+
+
